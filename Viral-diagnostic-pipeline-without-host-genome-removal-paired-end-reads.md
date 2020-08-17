@@ -31,13 +31,13 @@ for i1 in `ls /share/fps/nosoltan/utk/*_R1*fastq.gz`
 
 do
 
- i2=`sed 's/_R1_001.fastq.gz/_R2_001.fastq.gz/' <(echo $i1)`
+ i2=`sed 's/_R1_001.fastq.gz/_R2_001.fastq.gz/' <(echo $i1)`     # in case of single-end reads, delete this line
  BASE=$(basename $i1 | sed 's/-smallRNA_R1_001.fastq.gz*//g')
  echo "$i1"
- echo "$i2"
+ echo "$i2"                                                      # in case of single-end reads, delete this line
 
 
- spades.py -1 $i1 -2 $i2 \
+ spades.py -1 $i1 -2 $i2 \                                       # in case of single-end reads, delete "-2 $i2"
  -t 72 -o /share/fps/nosoltan/2_analysis/method_2/assembly_spades/$BASE &
 
 done
