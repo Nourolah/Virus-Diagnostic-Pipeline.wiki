@@ -8,3 +8,5 @@
 [Get virus read count](https://github.com/Nourolah/Virus-Diagnostic-Pipeline/wiki/Get-virus-read-count)
 
 [Kraken2 and bracken for metagenomic classification](https://github.com/Nourolah/Virus-Diagnostic-Pipeline/wiki/Kraken2-and-bracken-for-metagenomic-classification)
+
+[Sequence subset](https://github.com/Nourolah/Virus-Diagnostic-Pipeline/wiki/Sequence-subset)
