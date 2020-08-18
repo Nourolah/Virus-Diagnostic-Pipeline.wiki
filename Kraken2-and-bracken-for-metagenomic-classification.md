@@ -29,6 +29,7 @@ module load kraken2
 kraken2 --db /software/kraken2/2.0.8-beta/lssc0-linux/db \
 --threads 30 --report /nosoltan/kraken2/kraken.report \
 --output /nosoltan/kraken2/kraken.tab \
+--memory-mapping \   # avoid loading database into RAM
 --use-names \
 /nosoltan/kraken2/FT293_S7_R1_001.subset.fastq
 
