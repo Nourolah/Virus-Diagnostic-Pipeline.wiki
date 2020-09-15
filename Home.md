@@ -10,3 +10,5 @@
 [Kraken2 and bracken for metagenomic classification](https://github.com/Nourolah/Virus-Diagnostic-Pipeline/wiki/Kraken2-and-bracken-for-metagenomic-classification)
 
 [Sequence subset](https://github.com/Nourolah/Virus-Diagnostic-Pipeline/wiki/Sequence-subset)
+
+[Two de novo assembly plus cd hit and then blast](https://github.com/Nourolah/Virus-Diagnostic-Pipeline/wiki/Two-de-novo-assembly-plus-cd-hit-and-then-blast)
