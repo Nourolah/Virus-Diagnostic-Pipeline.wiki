@@ -1,3 +1,8 @@
+This code is used in the Slurm environment.
+
+The code should be saved as `code.sh` and then submit as `sbatch code.sh`
+
+```
 #!/bin/bash
 #SBATCH --job-name=vla-seco
 #SBATCH --nodes=1
@@ -140,3 +145,4 @@ do
  done &
 done
 wait
+```
