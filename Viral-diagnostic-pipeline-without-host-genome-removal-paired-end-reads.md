@@ -66,7 +66,8 @@ do
 done
 wait
 
-
+echo "### BLASTN DONE ###"
+echo `date`
 
 echo "### BLASTX ###"
 echo `date`
@@ -84,7 +85,8 @@ do
 done
 wait
 
-
+echo "### BLASTX DONE ###"
+echo `date`
 
 echo "### TBLASTX ###"
 echo `date`
