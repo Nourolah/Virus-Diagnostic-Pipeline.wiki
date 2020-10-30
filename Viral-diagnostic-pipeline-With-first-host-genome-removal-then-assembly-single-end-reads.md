@@ -22,8 +22,8 @@ echo `date`
 module load bowtie2
 module load samtools
 
-#bowtie2-build -f /share/fps/nosoltan/2_analysis/database/GCF_000346465.2_Prunus_persica_NCBIv2_genomic.fna \
-#/share/fps/nosoltan/2_analysis/database/GCF_000346465.2_Prunus_persica_NCBIv2_genomic
+#bowtie2-build -f /share/fps/nosoltan/2_analysis/database/GCF_000003745.3_12X_genomic.fna \
+#/share/fps/nosoltan/2_analysis/database/GCF_000003745.3_12X_genomic
 
 for i in `ls /share/fps/nosoltan/other/VLA-Seco/*.fastq.gz`
 
