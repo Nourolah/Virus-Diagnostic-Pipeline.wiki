@@ -110,7 +110,8 @@ do
 done
 wait
 
-
+echo "### BLASTN DONE ###"
+echo `date`
 
 echo "### BLASTX ###"
 echo `date`
@@ -128,7 +129,8 @@ do
 done
 wait
 
-
+echo "### BLASTX ###"
+echo `date`
 
 echo "### TBLASTX ###"
 echo `date`
