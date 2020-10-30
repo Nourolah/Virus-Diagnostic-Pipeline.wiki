@@ -13,4 +13,4 @@
 
 [Two de novo assembly plus cd hit and then blast](https://github.com/Nourolah/Virus-Diagnostic-Pipeline/wiki/Two-de-novo-assembly-plus-cd-hit-and-then-blast)
 
-[ddd](https://github.com/Nourolah/Virus-Diagnostic-Pipeline/wiki/Viral-diagnostic-pipeline-With-first-host-genome-removal-then-assembly-single-end-reads)
+[Viral diagnostic pipeline With first host genome removal then assembly single end reads](https://github.com/Nourolah/Virus-Diagnostic-Pipeline/wiki/Viral-diagnostic-pipeline-With-first-host-genome-removal-then-assembly-single-end-reads)
